@@ -1,5 +1,12 @@
 [
  {
+  "n": 75,
+  "cite": "J. Hu*, C. Oh*, S. Kang, B. Choung, Y. Lee, S.H. Lee, R. Löbenberg, B.-J. Lee**, C. Park**, Formulation challenges and future paradigms in cannabis-based product development, Journal of Pharmaceutical Investigation, (2026)",
+  "doi": "https://doi.org/10.1007/s40005-026-00838-x",
+  "year": 2026,
+  "lead": "corr"
+ },
+ {
   "n": 74,
   "cite": "J.Y. Yun, H.D. Nguyen, N.H. Dinh, J.-B. Park, C. Park, J.H. Cui, Q.-R. Cao, B.-J. Lee, Effect of alginate types and calcium concentration on morphological properties and controlled drug release of alginate-decorated PLGA nanoparticles, Carbohydrate Polymer Technologies and Applications, 16 (2026) 101265",
   "doi": "https://doi.org/10.1016/j.carpta.2026.101265",
@@ -7,21 +14,24 @@
  },
  {
   "n": 73,
-  "cite": "I.-K. Hong, D.H. Nam, Y. Jeong, J.-B. Park, C. Park**, B.-J. Lee, Design of immediate release combination preparation containing alkalizer and lansoprazole for mechanistic understanding of enhanced gastric stability, pharmacokinetics, and intragastric pH variability in healthy human subjects, International Journal of Pharmaceutics: X, 11 (2026) 100579",
+  "cite": "I.-K. Hong, D.H. Nam, Y. Jeong, J.-B. Park, C. Park**, B.-J. Lee**, Design of immediate release combination preparation containing alkalizer and lansoprazole for mechanistic understanding of enhanced gastric stability, pharmacokinetics, and intragastric pH variability in healthy human subjects, International Journal of Pharmaceutics: X, 11 (2026) 100579",
   "doi": "https://doi.org/10.1016/j.ijpx.2026.100579",
-  "year": 2026
+  "year": 2026,
+  "lead": "corr"
  },
  {
   "n": 72,
-  "cite": "D. Kim, J. Yoo, J. Baek, E. Ko, C. Park, B.-J. Lee, Multiple trace element delivery via ionic complexation of trisodium citrate dihydrate: Enhanced pH stability, controlled bioavailability, and reduced pain, Journal of Drug Delivery Science and Technology, 123 (2026) 108496",
+  "cite": "D. Kim, J. Yoo, J. Baek, E. Ko, C. Park**, B.-J. Lee**, Multiple trace element delivery via ionic complexation of trisodium citrate dihydrate: Enhanced pH stability, controlled bioavailability, and reduced pain, Journal of Drug Delivery Science and Technology, 123 (2026) 108496",
   "doi": "https://doi.org/10.1016/j.jddst.2026.108496",
-  "year": 2026
+  "year": 2026,
+  "lead": "corr"
  },
  {
   "n": 71,
   "cite": "H.-S. Oh*, C. Park*, I.-H. Park, B.-J. Lee, K.-Y. Weon, J.-B. Park, High Drug-loading Simvastatin Formulation: Hot Melt Extrusion and Self-microemulsifying Drug Delivery System, Journal of Pharmaceutical Innovation, 21 (2026) 590",
   "doi": "https://doi.org/10.1007/s12247-026-10791-9",
-  "year": 2026
+  "year": 2026,
+  "lead": "first"
  },
  {
   "n": 70,
@@ -31,7 +41,7 @@
  },
  {
   "n": 69,
-  "cite": "Lee, J. Min, D. Kim, Y. Choi, J. Park, M.J. Kim, C. Park, J.P. Jee, Y.J. Park, G. Shim, Nanoparticle-based critical quality attributes in complex generic development: regulatory perspectives from PEGylated liposomal doxorubicin case study, Journal of Pharmaceutical Investigation, (2026) 807",
+  "cite": "J. Lee, J. Min, D. Kim, Y. Choi, J. Park, M.J. Kim, C. Park, J.P. Jee, Y.J. Park, G. Shim, Nanoparticle-based critical quality attributes in complex generic development: regulatory perspectives from PEGylated liposomal doxorubicin case study, Journal of Pharmaceutical Investigation, (2026) 807",
   "doi": "https://doi.org/10.1007/s40005-026-00807-4",
   "year": 2026
  },
@@ -55,15 +65,17 @@
  },
  {
   "n": 65,
-  "cite": "J. Yoo, D. Kim, E.H. You, S. Park, J.-B. Park, C. Park**, B.-J. Lee, Development and bioavailability modulation of once-daily controlled release apixaban tablets by utilizing functional pharmaceutical excipients, Journal of Drug Delivery Science and Technology, 119 (2026) 108135",
+  "cite": "J. Yoo, D. Kim, E.H. You, S. Park, J.-B. Park, C. Park**, B.-J. Lee**, Development and bioavailability modulation of once-daily controlled release apixaban tablets by utilizing functional pharmaceutical excipients, Journal of Drug Delivery Science and Technology, 119 (2026) 108135",
   "doi": "https://doi.org/10.1016/j.jddst.2026.108135",
-  "year": 2026
+  "year": 2026,
+  "lead": "corr"
  },
  {
   "n": 64,
-  "cite": "Ko, E., Hu, J., Jeong, Y. C. Oh, SM Abdus, B-J Lee**, C. Park**, Advances in pharmaceutical formulation technologies for thermostable vaccine platforms considering patient-centered design. J. Pharm. Investig. (2025)",
+  "cite": "E. Ko, J. Hu, Y. Jeong, C. Oh, S.M. Abdus, B.-J. Lee**, C. Park**, Advances in pharmaceutical formulation technologies for thermostable vaccine platforms considering patient-centered design. J. Pharm. Investig. (2025)",
   "doi": "https://doi.org/10.1007/s40005-025-00795-x",
-  "year": 2025
+  "year": 2025,
+  "lead": "corr"
  },
  {
   "n": 63,
@@ -75,7 +87,8 @@
   "n": 62,
   "cite": "C. Park, V.S. Renuka, B.-J. Lee, I. de la Peña, J.-B. Park, Advancements of hot-melt extrusion technology to address unmet patient needs and pharmaceutical quality aspects, Journal of Pharmaceutical Investigation, 55 (2025) 333-350",
   "doi": "https://doi.org/10.1007/s40005-024-00684-9",
-  "year": 2025
+  "year": 2025,
+  "lead": "first"
  },
  {
   "n": 61,
@@ -91,9 +104,10 @@
  },
  {
   "n": 59,
-  "cite": "H.-M. Jeong, H. Kim, T. Jang, A. Choi, J.-B. Park, C. Park^(**), B.-J. Lee, Release-modulating mechanism and comparative pharmacokinetics in beagle dogs of bethanechol-loaded oral dosage forms, International Journal of Pharmaceutics, 669 (2025) 125091",
+  "cite": "H.-M. Jeong, H. Kim, T. Jang, A. Choi, J.-B. Park, C. Park**, B.-J. Lee**, Release-modulating mechanism and comparative pharmacokinetics in beagle dogs of bethanechol-loaded oral dosage forms, International Journal of Pharmaceutics, 669 (2025) 125091",
   "doi": "https://doi.org/10.1016/j.ijpharm.2024.125091",
-  "year": 2025
+  "year": 2025,
+  "lead": "corr"
  },
  {
   "n": 58,
@@ -109,9 +123,10 @@
  },
  {
   "n": 56,
-  "cite": "Y.-H. Kim^(*), C. Park^(*), H.D. Nguyen, H. V Ngo, B.-J. Lee, Self-assembled nanonization of fatty acid-conjugated vaccine antigen for enhanced thermal stability, International Journal of Pharmaceutics, 658 (2024) 124176",
+  "cite": "Y.-H. Kim*, C. Park*, H.D. Nguyen, H. V Ngo, B.-J. Lee, Self-assembled nanonization of fatty acid-conjugated vaccine antigen for enhanced thermal stability, International Journal of Pharmaceutics, 658 (2024) 124176",
   "doi": "https://doi.org/10.1016/j.ijpharm.2024.124176",
-  "year": 2024
+  "year": 2024,
+  "lead": "first"
  },
  {
   "n": 55,
@@ -141,7 +156,8 @@
   "n": 51,
   "cite": "C. Park, J. Zuo, M.-C. Gil, R. Löbenberg, B.-J. Lee, Investigation of Cannabinoid Acid/Cyclodextrin Inclusion Complex for Improving Physicochemical and Biological Performance, Pharmaceutics, 15 (2023) 2533",
   "doi": "https://doi.org/10.3390/pharmaceutics15112533",
-  "year": 2023
+  "year": 2023,
+  "lead": "first"
  },
  {
   "n": 50,
@@ -165,7 +181,8 @@
   "n": 47,
   "cite": "H.-K. Seo*, C. Park*, H.-S. Oh, I.-H. Park, C.-Y. Kang, B.-J. Lee, I.d.l. Peña, K.-Y. Weon, J.-B. Park, Development of fixed-dose combination with dual-release properties using double-melt extrusion technology, Journal of Drug Delivery Science and Technology, 87 (2023) 104809",
   "doi": "https://doi.org/10.1016/j.jddst.2023.104809",
-  "year": 2023
+  "year": 2023,
+  "lead": "first"
  },
  {
   "n": 46,
@@ -201,13 +218,15 @@
   "n": 41,
   "cite": "J.-H. Lee*, C. Park*, I.-O. Song, B.-J. Lee, C.-Y. Kang, J.-B. Park, Investigation of Patient-Centric 3D-Printed Orodispersible Films Containing Amorphous Aripiprazole, Pharmaceuticals, 15 (2022) 895",
   "doi": "https://doi.org/10.3390/ph15070895",
-  "year": 2022
+  "year": 2022,
+  "lead": "first"
  },
  {
   "n": 40,
   "cite": "C. Park, J.H. Lee, G. Jin, H.V. Ngo, J.B. Park, T.T.D. Tran, P.H.L. Tran, B.J. Lee, Release Kinetics of Hydroxypropyl Methylcellulose Governing Drug Release and Hydrodynamic Changes of Matrix Tablet, Curr Drug Deliv, 19 (2022) 520-533",
   "doi": "https://doi.org/10.2174/1567201818666210820101549",
-  "year": 2022
+  "year": 2022,
+  "lead": "first"
  },
  {
   "n": 39,
@@ -255,13 +274,15 @@
   "n": 32,
   "cite": "C. Park, J. Zuo, V. Somayaji, B.-J. Lee, R. Lobenberg, Development of a novel cannabinoid-loaded microemulsion towards an improved stability and transdermal delivery, International Journal of Pharmaceutics, 604 (2021) 120766",
   "doi": "https://doi.org/10.1016/j.ijpharm.2021.120766",
-  "year": 2021
+  "year": 2021,
+  "lead": "first"
  },
  {
   "n": 31,
   "cite": "J.-H. Lee*, C. Park*, K.-Y. Weon, C.-Y. Kang, B.-J. Lee, J.-B. Park, Improved Bioavailability of Poorly Water-Soluble Drug by Targeting Increased Absorption through Solubility Enhancement and Precipitation Inhibition, Pharmaceuticals, 14 (2021) 1255",
   "doi": "https://doi.org/10.3390/ph14121255",
-  "year": 2021
+  "year": 2021,
+  "lead": "first"
  },
  {
   "n": 30,
@@ -291,13 +312,15 @@
   "n": 26,
   "cite": "C. Park, N. Meghani, R. Loebenberg, J.-H. Cui, Q.-R. Cao, B.-J. Lee, Fatty acid chain length impacts nanonizing capacity of albumin-fatty acid nanomicelles: Enhanced physicochemical property and cellular delivery of poorly water-soluble drug, European Journal of Pharmaceutics and Biopharmaceutics, 152 (2020) 257-269",
   "doi": "https://doi.org/10.1016/j.ejpb.2020.05.011",
-  "year": 2020
+  "year": 2020,
+  "lead": "first"
  },
  {
   "n": 25,
   "cite": "C. Park, N. Baek, R. Loebenberg, B.-J. Lee, Importance of the fatty acid chain length on in vitro and in vivo anticancer activity of fattigation-platform albumin nanoparticles in human colorectal cancer xenograft mice model, Journal of Controlled Release, 324 (2020) 55-68",
   "doi": "https://doi.org/10.1016/j.jconrel.2020.05.001",
-  "year": 2020
+  "year": 2020,
+  "lead": "first"
  },
  {
   "n": 24,
@@ -321,19 +344,22 @@
   "n": 21,
   "cite": "T. Kang*, C. Park*, N. Meghani, T.T.D. Tran, P.H.L. Tran, B.-J. Lee, Shear stress-dependent targeting efficiency using self-assembled gelatin-oleic nanoparticles in a biomimetic microfluidic system, Pharmaceutics, 12 (2020) 555",
   "doi": "https://doi.org/10.3390/pharmaceutics12060555",
-  "year": 2020
+  "year": 2020,
+  "lead": "first"
  },
  {
   "n": 20,
   "cite": "C. Park, N.M. Meghani, Y. Shin, E. Oh, J.-B. Park, J.-H. Cui, Q.-R. Cao, T.T.-D. Tran, P.H.-L. Tran, B.-J. Lee, Investigation of crystallization and salt formation of poorly water-soluble telmisartan for enhanced solubility, Pharmaceutics, 11 (2019) 102",
   "doi": "https://doi.org/10.3390/pharmaceutics11030102",
-  "year": 2019
+  "year": 2019,
+  "lead": "first"
  },
  {
   "n": 19,
   "cite": "C. Park, N. Meghani, H. Amin, P.H.L. Tran, T.T.D. Tran, V.H. Nguyen, B.-J. Lee, The roles of short and long chain fatty acids on physicochemical properties and improved cancer targeting of albumin-based fattigation-platform nanoparticles containing doxorubicin, International journal of pharmaceutics, 564 (2019) 124-135",
   "doi": "https://doi.org/10.1016/j.ijpharm.2019.04.038",
-  "year": 2019
+  "year": 2019,
+  "lead": "first"
  },
  {
   "n": 18,
@@ -345,7 +371,8 @@
   "n": 17,
   "cite": "J.-B. Park*, C. Park*, Z.Z. Piao, H.H. Amin, N.M. Meghani, P.H.L. Tran, T.T.D. Tran, J.-H. Cui, Q.-R. Cao, E. Oh, pH-independent controlled release tablets containing nanonizing valsartan solid dispersions for less variable bioavailability in humans, Journal of Drug Delivery Science and Technology, 46 (2018) 365-377",
   "doi": null,
-  "year": 2018
+  "year": 2018,
+  "lead": "first"
  },
  {
   "n": 16,
@@ -363,7 +390,8 @@
   "n": 14,
   "cite": "K.-H. Lee*, C. Park*, G. Oh, J.-B. Park, B.-J. Lee, New blends of hydroxypropylmethylcellulose and Gelucire 44/14: physical property and controlled release of drugs with different solubility, Journal of Pharmaceutical Investigation, 48 (2018) 313-321",
   "doi": null,
-  "year": 2018
+  "year": 2018,
+  "lead": "first"
  },
  {
   "n": 13,
@@ -375,7 +403,8 @@
   "n": 12,
   "cite": "C. Park, N.M. Meghani, H.H. Amin, V.H. Nguyen, B.-J. Lee, Patient-centered drug delivery and its potential applications for unmet medical needs, Therapeutic delivery, 8 (2017) 775-790",
   "doi": null,
-  "year": 2017
+  "year": 2017,
+  "lead": "first"
  },
  {
   "n": 11,
@@ -405,7 +434,8 @@
   "n": 7,
   "cite": "H. Van Nguyen*, C. Park*, E. Oh, B.-J. Lee, Improving the dissolution rate of a poorly water-soluble drug via adsorption onto pharmaceutical diluents, Journal of Drug Delivery Science and Technology, 35 (2016) 146-154",
   "doi": null,
-  "year": 2016
+  "year": 2016,
+  "lead": "first"
  },
  {
   "n": 6,
@@ -429,13 +459,15 @@
   "n": 3,
   "cite": "T.-H. Tran*, C. Park*, T. Kang, Y.-J. Park, E. Oh, B.-J. Lee, Micromeritic properties and instrumental analysis of physical mixtures and solid dispersions with adsorbent containing losartan: Comparison of dissolution-differentiating factors, Powder Technology, 272 (2015) 269-275",
   "doi": null,
-  "year": 2015
+  "year": 2015,
+  "lead": "first"
  },
  {
   "n": 2,
   "cite": "C. Park, C.L.-N. Vo, T. Kang, E. Oh, B.-J. Lee, New method and characterization of self-assembled gelatin-oleic nanoparticles using a desolvation method via carbodiimide/N-hydroxysuccinimide (EDC/NHS) reaction, European Journal of Pharmaceutics and Biopharmaceutics, 89 (2015) 365-373",
   "doi": null,
-  "year": 2015
+  "year": 2015,
+  "lead": "first"
  },
  {
   "n": 1,
