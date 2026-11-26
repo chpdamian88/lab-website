@@ -4,7 +4,8 @@ function navActive(){document.querySelectorAll('.nav ul a').forEach(a=>{
   if(a.getAttribute('href')===location.pathname.split('/').pop()||(a.getAttribute('href')==='index.html'&&location.pathname.endsWith('/')))a.classList.add('active');});}
 function pubLine(p){
   const d=p.doi?` <a class="doi" href="${p.doi}" target="_blank" rel="noopener">DOI</a>`:'';
-  return `<li><span class="n">[${p.n}]</span> ${p.cite}.${d}</li>`;}
+  const c=p.lead?p.cite.replace(/C\. Park(\*{0,2})/,'<b class="pi">C. Park$1</b>'):p.cite;
+  return `<li${p.lead?' class="lead"':''}><span class="n">[${p.n}]</span> ${c}.${d}</li>`;}
 async function renderPubs(sel,limit){
   const ps=await J('data/publications.json');
   const box=$(sel); if(!box)return;
