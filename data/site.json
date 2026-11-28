@@ -9,6 +9,7 @@
   "email": "chpark@jejunu.ac.kr",
   "tel": "064-754-2652",
   "addr": "제주특별자치도 제주시 제주대학로 102, 제주대학교 약학대학 1호관 316호",
+  "addr_en": "Rm 316, Bldg 1, College of Pharmacy, Jeju National University, 102 Jejudaehak-ro, Jeju-si, Jeju 63243, Republic of Korea",
   "scholar": "https://scholar.google.co.kr/citations?user=BTE-tboAAAAJ",
   "orcid": "https://orcid.org/0000-0003-4951-3213",
   "short": "PC-BACL"
@@ -17,10 +18,16 @@
   "name_ko": "박철훈",
   "name_en": "Chulhun Park, Ph.D.",
   "title": "부교수 / Associate Professor",
+  "title_en": "Associate Professor",
   "role": "제주약학연구소 소장 · 신약연구개발지원센터",
+  "role_en": "Director, Jeju Research Institute of Pharmaceutical Sciences · Center for Drug Research & Development Support",
   "edu": [
    "약학박사, 아주대학교 (2018)",
    "약학사, 강원대학교 (2012)"
+  ],
+  "edu_en": [
+   "Ph.D. in Pharmacy, Ajou University (2018)",
+   "B.S. in Pharmacy, Kangwon National University (2012)"
   ],
   "career": [
    "제주대학교 약학대학 부교수 (2026.09~현재), 조교수 (2022.09~2026.08)",
@@ -28,12 +35,25 @@
    "University of Alberta 박사후연구원 (2019~2022)",
    "한국유나이티드제약㈜ 연구원 (2018~2019)"
   ],
+  "career_en": [
+   "Associate Professor (2026.09–present) and Assistant Professor (2022.09–2026.08), College of Pharmacy, Jeju National University",
+   "Member, Central Pharmaceutical Affairs Advisory Committee, Ministry of Food and Drug Safety (2026.09–2028.09)",
+   "Postdoctoral Fellow, University of Alberta (2019–2022)",
+   "Researcher, Korea United Pharm. (2018–2019)"
+  ],
   "interests": [
    "Fattigation-platform 기술",
    "가용화·안정화·나노화 제제",
    "선택적 방출제어·고온용융압출(HME)",
    "생체모사 미세유체 시스템",
    "재조합 알부민 기반 정밀 나노전달"
+  ],
+  "interests_en": [
+   "Fattigation-platform technology",
+   "Solubilization, stabilization and nanosizing formulations",
+   "Selective controlled release · hot-melt extrusion (HME)",
+   "Biomimetic microfluidic systems",
+   "Recombinant albumin-based precision nanodelivery"
   ]
  }
 }

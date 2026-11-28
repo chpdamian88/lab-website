@@ -1,6 +1,7 @@
 [
  {
   "title": "2026 한국약제학회 과학의 달 기념 심포지엄",
+  "title_en": "2026 KSPST Symposium in Celebration of Science Month",
   "items": [
    {
     "src": "images/gallery/g00_00.jpg",
@@ -26,6 +27,7 @@
  },
  {
   "title": "2026 석사과정 졸업식 (Master's Graduation Ceremony)",
+  "title_en": "2026 Master's Graduation Ceremony",
   "items": [
    {
     "src": "images/gallery/g01_00.jpg",
@@ -51,6 +53,7 @@
  },
  {
   "title": "2025 한국약제학회 Annual Meeting & International Conference (KSPST)",
+  "title_en": "2025 KSPST Annual Meeting & International Conference",
   "items": [
    {
     "src": "images/gallery/g02_00.jpg",
@@ -92,6 +95,7 @@
  },
  {
   "title": "제주대–아주대 약제학 연구실 특별세미나 (Prof. Raimar Loebenberg 초청)",
+  "title_en": "Jeju National University–Ajou University Pharmaceutics Laboratories Special Seminar (invited speaker: Prof. Raimar Loebenberg)",
   "items": [
    {
     "src": "images/gallery/g03_00.jpg",
@@ -162,6 +166,7 @@
  },
  {
   "title": "2025 대한약학회 추계국제학술대회",
+  "title_en": "2025 PSK Fall International Conference",
   "items": [
    {
     "src": "images/gallery/g05_00.jpg",
@@ -195,6 +200,7 @@
  },
  {
   "title": "2025 대한약학회 춘계국제학술대회",
+  "title_en": "2025 PSK Spring International Conference",
   "items": [
    {
     "src": "images/gallery/g06_00.jpg",
@@ -208,6 +214,7 @@
  },
  {
   "title": "2025 한국약제학회 과학의 달 기념 심포지엄",
+  "title_en": "2025 KSPST Symposium in Celebration of Science Month",
   "items": [
    {
     "src": "images/gallery/g07_00.jpg",
