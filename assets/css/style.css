@@ -221,3 +221,37 @@ footer .fal{color:var(--muted);font-size:12px}
 .pcard[class*="lv-"]{border-color:color-mix(in srgb,var(--lvc) 28%,var(--line))}
 .lvlegend{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 18px}
 .lvlegend span{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--lvbg);color:var(--lvtx)}
+
+/* ================= Language toggle (KOR / ENG) ================= */
+html[lang="en"] [data-ko-only]{display:none!important}
+/* keep the header metrics identical in both languages (Korean mode renders it in Pretendard) */
+html[lang="en"] header.top{font-family:"Pretendard","Inter",-apple-system,"Segoe UI",Roboto,sans-serif}
+.lang-btn{display:inline-flex;align-items:center;gap:1px;flex:0 0 auto;margin:0;padding:2px;
+ border:1px solid color-mix(in srgb,var(--navy) 30%,var(--line));border-radius:20px;background:#fff;
+ font:700 10.5px/1 "Inter","Pretendard",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.04em;
+ color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lang-btn [data-l]{padding:4px 7px;border-radius:20px;transition:background .15s,color .15s}
+.lang-btn .sep{color:#c3cdd8;font-weight:400}
+html:not([lang="en"]) .lang-btn [data-l="ko"],html[lang="en"] .lang-btn [data-l="en"]{background:var(--navy);color:#fff}
+.lang-btn:hover{border-color:var(--navy)}
+.lang-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* wide screens: the nav links fill the row, so the toggle sits above them at the top-right */
+@media(min-width:1081px){
+ .nav{position:relative}
+ .nav .lang-btn{position:absolute;top:6px;right:0}
+ .nav ul{align-self:flex-end;margin-bottom:-2px}
+}
+/* narrower: toggle stays on the brand row (right), links wrap below as before */
+@media(max-width:1080px){
+ .nav .lang-btn{margin-left:auto;margin-right:6px}
+ .nav ul{flex-basis:100%}
+}
+@media(max-width:620px){
+ .nav{column-gap:8px}
+ .brand{flex:1 1 0;min-width:0;gap:9px}
+ .brand .bk{font-size:11px}
+ .nav .lang-btn{margin-right:4px}
+ .lang-btn .sep{display:none}
+ .lang-btn [data-l]{padding:4px 5px}
+ .nav ul{gap:6px 14px}
+}
