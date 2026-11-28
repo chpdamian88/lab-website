@@ -1,5 +1,51 @@
 const $=(s,r=document)=>r.querySelector(s);
-async function J(p){const r=await fetch(p);return r.json();}
+const _JC={};
+function J(p){return _JC[p]||(_JC[p]=fetch(p).then(r=>r.json()).catch(e=>{delete _JC[p];throw e;}));}
+
+/* ---------------- Language (KOR / ENG) ----------------
+   Static text: elements carry data-en="English HTML"; the Korean original is kept in data-ko on first switch.
+   [data-ko-only] elements are hidden in ENG (CSS). Data-driven text: JSON fields with an _en suffix, read via T(). */
+const LANG_KEY='pcbacl-lang';
+function lsGet(){try{return localStorage.getItem(LANG_KEY);}catch(e){return null;}}
+function lsSet(v){try{localStorage.setItem(LANG_KEY,v);return localStorage.getItem(LANG_KEY)===v;}catch(e){return false;}}
+function urlLang(){try{const v=new URLSearchParams(location.search).get('lang');return v==='en'||v==='ko'?v:null;}catch(e){return null;}}
+let LANG=(urlLang()||lsGet())==='en'?'en':'ko';
+let LS_OK=urlLang()?lsSet(LANG):true;
+const T=(o,k)=>{if(!o)return '';const e=o[k+'_en'];return LANG==='en'&&e!=null&&e!==''?e:o[k];};
+const L=(ko,en)=>LANG==='en'?en:ko;
+const RENDERS=[];let REPLAY=false;
+function track(fn,args){if(!REPLAY)RENDERS.push([fn,[...args]]);}
+function applyStatic(){
+  document.documentElement.lang=LANG;
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    if(LANG==='en'){if(!el.hasAttribute('data-ko'))el.setAttribute('data-ko',el.innerHTML);el.innerHTML=el.getAttribute('data-en');}
+    else if(el.hasAttribute('data-ko'))el.innerHTML=el.getAttribute('data-ko');});
+  document.querySelectorAll('[data-en-label]').forEach(el=>{
+    if(!el.hasAttribute('data-ko-label'))el.setAttribute('data-ko-label',el.getAttribute('aria-label')||'');
+    el.setAttribute('aria-label',el.getAttribute(LANG==='en'?'data-en-label':'data-ko-label'));});
+  const b=document.getElementById('langBtn');
+  if(b){const t=LANG==='en'?'한국어로 보기 (Switch to Korean)':'Switch to English (영어로 보기)';b.setAttribute('aria-label',t);b.title=t;}
+}
+function setLang(l){
+  if(l!=='en'&&l!=='ko')return;
+  LANG=l;LS_OK=lsSet(l);
+  try{const u=new URL(location.href);
+    if(u.searchParams.has('lang')||!LS_OK){if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');
+      history.replaceState(history.state,'',u.pathname+u.search+u.hash);}}catch(e){}
+  applyStatic();
+  REPLAY=true;try{RENDERS.forEach(([f,a])=>f(...a));}finally{REPLAY=false;}
+}
+(function initLang(){
+  applyStatic();
+  const b=document.getElementById('langBtn');
+  if(b)b.addEventListener('click',()=>setLang(LANG==='en'?'ko':'en'));
+  /* if localStorage is unavailable, carry ?lang=en across internal links */
+  document.addEventListener('click',e=>{
+    if(LS_OK||LANG!=='en')return;
+    const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    const h=a.getAttribute('href');if(!/^[\w.-]+\.html(#.*)?$/.test(h))return;
+    const i=h.indexOf('#');a.setAttribute('href',(i<0?h:h.slice(0,i))+'?lang=en'+(i<0?'':h.slice(i)));});
+})();
 function navActive(){document.querySelectorAll('.nav ul a').forEach(a=>{
   if(a.getAttribute('href')===location.pathname.split('/').pop()||(a.getAttribute('href')==='index.html'&&location.pathname.endsWith('/')))a.classList.add('active');});}
 function pubLine(p){
@@ -21,17 +67,19 @@ async function renderPubs(sel,limit){
   box.innerHTML=list.map(pubLine).join('');
 }
 async function renderHighlights(sel){
+  track(renderHighlights,arguments);
   const hs=await J('data/highlights.json'); const b=$(sel); if(!b)return;
   b.innerHTML=hs.map(h=>`<article class="ga"><img src="${h.img}" alt="graphical abstract" loading="lazy">
    <div class="b"><span class="pill ${h.pillar==='DDS'?'dds':''}">${h.pillar==='DDS'?'Drug Delivery':'Formulation'}</span>
-   <h4>${h.title}</h4><div class="v">${h.venue}</div>
+   <h4>${T(h,'title')}</h4><div class="v">${h.venue}</div>
    <div class="v"><a href="${h.doi}" target="_blank" rel="noopener">${h.doi.replace('https://','')}</a></div>
    <div class="c">${h.credit}</div></div></article>`).join('');
 }
 async function renderNews(sel,limit){
+  track(renderNews,arguments);
   const ns=await J('data/news.json'); const b=$(sel); if(!b)return;
   b.innerHTML=(limit?ns.slice(0,limit):ns).map(n=>`<div class="news"><div class="d">${n.date}<span class="tg tg-${n.tag}">${n.tag}</span></div>
-   <h4>${n.title}</h4><p>${n.body}</p></div>`).join('');
+   <h4>${T(n,'title')}</h4><p>${T(n,'body')}</p></div>`).join('');
 }
 
 function initials(name){
@@ -62,54 +110,58 @@ async function renderMembers(cur,alu,place){
   }
 }
 async function renderAch(){
+  track(renderAch,arguments);
   const a=await J('data/achievements.json');
   const put=(s,arr)=>{const b=$(s);if(b)b.innerHTML='<ol class="pubs">'+arr.map((x,i)=>`<li>${x}</li>`).join('')+'</ol>';};
-  put('#reg',a.registered);put('#filed',a.filed);put('#proc',a.proceedings);
-  const g=$('#grants'); if(g)g.innerHTML='<ol class="pubs">'+a.awards.map(x=>`<li>${x.replace(/\*\*/g,'')}</li>`).join('')+'</ol>';
+  put('#reg',T(a,'registered'));put('#filed',T(a,'filed'));put('#proc',T(a,'proceedings'));
+  const g=$('#grants'); if(g)g.innerHTML='<ol class="pubs">'+T(a,'awards').map(x=>`<li>${x.replace(/\*\*/g,'')}</li>`).join('')+'</ol>';
 }
 document.addEventListener('DOMContentLoaded',navActive);
 const AGENCY={
- mist :{ko:"과학기술정보통신부",  ab:"과기정통부", en:"MSIT · NRF"},
- mfds :{ko:"식품의약품안전처",    ab:"식약처",     en:"MFDS · NIFDS"},
- motie:{ko:"산업통상자원부",      ab:"산업부",     en:"MOTIE"},
- mss  :{ko:"중소벤처기업부",      ab:"중기부",     en:"MSS · TIPA"},
- add  :{ko:"국방과학연구소",      ab:"국방과학연구소", en:"ADD"},
- corp :{ko:"기업 수탁",           ab:"기업",       en:"Industry"}};
+ mist :{ko:"과학기술정보통신부",  ab:"과기정통부", abEn:"MSIT",  en:"MSIT · NRF"},
+ mfds :{ko:"식품의약품안전처",    ab:"식약처",     abEn:"MFDS",  en:"MFDS · NIFDS"},
+ motie:{ko:"산업통상자원부",      ab:"산업부",     abEn:"MOTIE", en:"MOTIE"},
+ mss  :{ko:"중소벤처기업부",      ab:"중기부",     abEn:"MSS",   en:"MSS · TIPA"},
+ add  :{ko:"국방과학연구소",      ab:"국방과학연구소", abEn:"ADD", en:"ADD"},
+ corp :{ko:"기업 수탁",           ab:"기업",       abEn:"Industry", en:"Industry"}};
+const AB=a=>LANG==='en'?AGENCY[a].abEn:AGENCY[a].ab;
 const ROLE={
  lead:{ko:"연구책임자 (주관)",       en:"Principal Investigator"},
  co  :{ko:"공동연구개발기관 책임",   en:"Co-PI (JNU)"},
  part:{ko:"참여연구원",              en:"Participating researcher"}};
 
 async function renderProjects(sel){
+  track(renderProjects,arguments);
   const ps=await J('data/projects.json'); const b=document.querySelector(sel); if(!b)return;
+  const prevF=(b.querySelector('#pfilt button.on')||{}).dataset;
 
   const used=[...new Set(ps.map(p=>p.ag))];
   const legend=`<div class="plegend">
-    <div class="pl-row"><span class="pl-h">부처 · Funding agency</span>${
-      used.map(a=>`<span class="ag-chip ag-${a}">${AGENCY[a].ab}<i>${AGENCY[a].en}</i></span>`).join('')}</div>
-    <div class="pl-row"><span class="pl-h">역할 · Role</span>
-      <span class="rl solid">책임 (주관·공동) </span>
-      <span class="rl">참여</span></div></div>`;
+    <div class="pl-row"><span class="pl-h">${L('부처 · Funding agency','Funding agency')}</span>${
+      used.map(a=>`<span class="ag-chip ag-${a}">${LANG==='en'?AGENCY[a].en:`${AGENCY[a].ab}<i>${AGENCY[a].en}</i>`}</span>`).join('')}</div>
+    <div class="pl-row"><span class="pl-h">${L('역할 · Role','Role')}</span>
+      <span class="rl solid">${L('책임 (주관·공동) ','PI / Co-PI')}</span>
+      <span class="rl">${L('참여','Participant')}</span></div></div>`;
 
   const filters=`<div class="pfilters" id="pfilt">
-    <button class="on" data-f="all">전체 <span>${ps.length}</span></button>
-    <button data-f="role:lead,co">책임과제 <span>${ps.filter(p=>p.role!=='part').length}</span></button>
-    ${used.map(a=>`<button data-f="ag:${a}" class="fb-${a}">${AGENCY[a].ab} <span>${ps.filter(p=>p.ag===a).length}</span></button>`).join('')}
+    <button class="on" data-f="all">${L('전체','All')} <span>${ps.length}</span></button>
+    <button data-f="role:lead,co">${L('책임과제','PI projects')} <span>${ps.filter(p=>p.role!=='part').length}</span></button>
+    ${used.map(a=>`<button data-f="ag:${a}" class="fb-${a}">${AB(a)} <span>${ps.filter(p=>p.ag===a).length}</span></button>`).join('')}
   </div>`;
 
   const card=p=>`<article class="pcard2 ag-${p.ag}" data-ag="${p.ag}" data-role="${p.role}">
     <div class="pc-bar"></div>
     <div class="pc-body">
       <div class="pc-tags">
-        <span class="ag-chip ag-${p.ag}">${AGENCY[p.ag].ab}</span>
-        <span class="rl ${p.role==='part'?'':'solid'} ag-${p.ag}">${p.roleLabel||ROLE[p.role].ko}</span>
-        <span class="kind">${p.kind}</span>
-        <span class="per">${p.period}</span>
+        <span class="ag-chip ag-${p.ag}">${AB(p.ag)}</span>
+        <span class="rl ${p.role==='part'?'':'solid'} ag-${p.ag}">${p.roleLabel?T(p,'roleLabel'):ROLE[p.role][LANG==='en'?'en':'ko']}</span>
+        <span class="kind">${T(p,'kind')}</span>
+        <span class="per">${T(p,'period')}</span>
       </div>
-      <h3>${p.name}</h3>
-      <p class="pc-ag"><b>${p.agency}</b> · ${p.program}</p>
-      <p class="pc-goal"><b>연구목표.</b> ${p.goal}</p>
-      <ul class="pc-list">${p.content.map(c=>`<li>${c}</li>`).join('')}</ul>
+      <h3>${T(p,'name')}</h3>
+      <p class="pc-ag"><b>${T(p,'agency')}</b> · ${T(p,'program')}</p>
+      <p class="pc-goal"><b>${L('연구목표.','Objective.')}</b> ${T(p,'goal')}</p>
+      <ul class="pc-list">${T(p,'content').map(c=>`<li>${c}</li>`).join('')}</ul>
     </div></article>`;
 
   b.innerHTML=legend+filters+`<div id="plist">${ps.map(card).join('')}</div>`;
@@ -126,21 +178,25 @@ async function renderProjects(sel){
       el.style.display = show?'':'none';
     });
   });
+  if(prevF&&prevF.f&&prevF.f!=='all'){const nb=[...f.querySelectorAll('button')].find(x=>x.dataset.f===prevF.f);if(nb)nb.click();}
 }
 
 /* ---------------- Gallery ---------------- */
-let GAL=[], GIDX=0;
+let GAL=[], GIDX=0, GAL_BOUND=false;
 async function renderGallery(sel){
+  track(renderGallery,arguments);
   const albums=await J('data/gallery.json'); const b=$(sel); if(!b)return;
-  GAL=[]; albums.forEach(a=>a.items.forEach(it=>GAL.push({src:it.src,cap:a.title})));
+  GAL=[]; albums.forEach(a=>a.items.forEach(it=>GAL.push({src:it.src,cap:T(a,'title')})));
   let k=0;
   b.innerHTML=albums.map(a=>{
+    const at=T(a,'title');
     const cells=a.items.map(it=>{
       const i=k++;
-      return `<button class="gcell" data-i="${i}" aria-label="${a.title}">
-        <img src="${it.thumb}" alt="${a.title}" loading="lazy"></button>`;}).join('');
-    return `<section class="galbum"><h3>${a.title} <span class="gn">${a.items.length}</span></h3>
+      return `<button class="gcell" data-i="${i}" aria-label="${at}">
+        <img src="${it.thumb}" alt="${at}" loading="lazy"></button>`;}).join('');
+    return `<section class="galbum"><h3>${at} <span class="gn">${a.items.length}</span></h3>
       <div class="ggrid">${cells}</div></section>`;}).join('');
+  if(GAL_BOUND)return; GAL_BOUND=true;
   b.addEventListener('click',e=>{const c=e.target.closest('.gcell'); if(c) openLB(+c.dataset.i);});
   const lb=$('#lb');
   if(lb){
