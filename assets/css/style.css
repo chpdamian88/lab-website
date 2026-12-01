@@ -255,3 +255,10 @@ html:not([lang="en"]) .lang-btn [data-l="ko"],html[lang="en"] .lang-btn [data-l=
  .lang-btn [data-l]{padding:4px 5px}
  .nav ul{gap:6px 14px}
 }
+
+/* Members: 직급별 줄 배치 (PI·PhD / MS / UG) */
+.mrows{display:flex;flex-direction:column;gap:18px}
+.mrow{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.mrow>.pcard{flex:0 0 calc((100% - 36px)/3);box-sizing:border-box}
+@media(max-width:900px){.mrow>.pcard{flex-basis:calc((100% - 18px)/2)}}
+@media(max-width:620px){.mrow>.pcard{flex-basis:100%}}
