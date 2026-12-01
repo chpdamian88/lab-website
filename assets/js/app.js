@@ -97,9 +97,16 @@ function avatar(x,size){
 async function renderMembers(cur,alu,place){
   const m=await J('data/members.json');
   const LV={PI:'Principal Investigator',PhD:'Ph.D. course (Ph.D. Candidate)',MS:'Master course',UG:'Undergraduate student'};
-  if($(cur))$(cur).innerHTML=m.current.map(x=>`<div class="card pcard lv-${x.tag}"><span class="pill lvp">${LV[x.tag]||x.tag}</span>
+  // 직급별 줄 배치: 1줄 PI·박사과정 / 2줄 석사과정 / 3줄 학부연구생
+  const ROW={PI:0,PhD:0,MS:1,UG:2};
+  const card=x=>`<div class="card pcard lv-${x.tag}"><span class="pill lvp">${LV[x.tag]||x.tag}</span>
    <div class="phead">${avatar(x,96)}<div class="pmeta"><h3>${x.name}</h3><b>${x.role}</b></div></div>
-   <p>${x.topic}</p></div>`).join('');
+   <p>${x.topic}</p></div>`;
+  if($(cur)){
+    const rows=[];
+    m.current.forEach(x=>{const r=(x.row!=null)?x.row:(ROW[x.tag]??3);(rows[r]=rows[r]||[]).push(x);});
+    $(cur).innerHTML=rows.filter(Boolean).map(r=>`<div class="mrow">${r.map(card).join('')}</div>`).join('');
+  }
   if($(alu))$(alu).innerHTML=m.alumni.map(x=>`<div class="card pcard alum">
    <div class="phead">${avatar(x,76)}<div class="pmeta"><h3>${x.name}</h3><b>${x.role}</b></div></div>
    <p>${x.topic}</p>${x.now?`<p class="now">현재 <b>${x.now}</b>${x.nowEn?` <span class="bi">${x.nowEn}</span>`:''}</p>`:''}</div>`).join('');
