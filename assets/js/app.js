@@ -1,6 +1,6 @@
 const $=(s,r=document)=>r.querySelector(s);
 const _JC={};
-function J(p){return _JC[p]||(_JC[p]=fetch(p).then(r=>r.json()).catch(e=>{delete _JC[p];throw e;}));}
+function J(p){return _JC[p]||(_JC[p]=fetch(p,{cache:"no-cache"}).then(r=>r.json()).catch(e=>{delete _JC[p];throw e;}));}
 
 /* ---------------- Language (KOR / ENG) ----------------
    Static text: elements carry data-en="English HTML"; the Korean original is kept in data-ko on first switch.
