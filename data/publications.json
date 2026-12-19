@@ -1,5 +1,17 @@
 [
  {
+  "n": 77,
+  "cite": "S. Gwachha, Y. Song, C. Park, M.R. Woo, C. Lim, K.-S. Park, S.G. Jin, H.-G. Choi, J.H. Cho, J. Kim, H.J. Cho, H. Lee**, J.O. Kim**, D. Hwang**, Machine learning-derived drug encapsulation maps from a PEG-b-PDLLA copolymer library guide micelle formulation screening for poorly soluble drugs, Journal of Controlled Release, 402 (2027) 115623",
+  "doi": "https://doi.org/10.1016/j.jconrel.2026.115623",
+  "year": 2027
+ },
+ {
+  "n": 76,
+  "cite": "M.H.G. Kanaan**, B.-J. Lee, S.S. Abdullah, C. Park, A. Ghasemian, M. Marianne, Immunomodulatory Role of Stem Cells in Cancer: A Landscape of Tumor-Promoting and Tumor-Inhibitory Effects, OBM Genetics, 10(4) (2026) 364",
+  "doi": "https://doi.org/10.21926/obm.genet.2604364",
+  "year": 2026
+ },
+ {
   "n": 75,
   "cite": "J. Hu*, C. Oh*, S. Kang, B. Choung, Y. Lee, S.H. Lee, R. Löbenberg, B.-J. Lee**, C. Park**, Formulation challenges and future paradigms in cannabis-based product development, Journal of Pharmaceutical Investigation, (2026)",
   "doi": "https://doi.org/10.1007/s40005-026-00838-x",
@@ -28,7 +40,7 @@
  },
  {
   "n": 71,
-  "cite": "H.-S. Oh*, C. Park*, I.-H. Park, B.-J. Lee, K.-Y. Weon, J.-B. Park, High Drug-loading Simvastatin Formulation: Hot Melt Extrusion and Self-microemulsifying Drug Delivery System, Journal of Pharmaceutical Innovation, 21 (2026) 590",
+  "cite": "H.-S. Oh*, C. Park*, I.-H. Park, B.-J. Lee, K.-Y. Weon**, J.-B. Park**, High Drug-loading Simvastatin Formulation: Hot Melt Extrusion and Self-microemulsifying Drug Delivery System, Journal of Pharmaceutical Innovation, 21 (2026) 590",
   "doi": "https://doi.org/10.1007/s12247-026-10791-9",
   "year": 2026,
   "lead": "first"
@@ -370,109 +382,109 @@
  {
   "n": 17,
   "cite": "J.-B. Park*, C. Park*, Z.Z. Piao, H.H. Amin, N.M. Meghani, P.H.L. Tran, T.T.D. Tran, J.-H. Cui, Q.-R. Cao, E. Oh, pH-independent controlled release tablets containing nanonizing valsartan solid dispersions for less variable bioavailability in humans, Journal of Drug Delivery Science and Technology, 46 (2018) 365-377",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.jddst.2018.05.031",
   "year": 2018,
   "lead": "first"
  },
  {
   "n": 16,
   "cite": "N.M. Meghani, H.H. Amin, T.T.D. Tran, P.H.L. Tran, C. Park, B.-J. Lee, Modulation of serum albumin protein corona for exploring cellular behaviors of fattigation-platform nanoparticles, Colloids and Surfaces B: Biointerfaces, 170 (2018) 179-186",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.colsurfb.2018.05.060",
   "year": 2018
  },
  {
   "n": 15,
   "cite": "N.M. Meghani, H.H. Amin, C. Park, J.-B. Park, J.-H. Cui, Q.-R. Cao, B.-J. Lee, Design and evaluation of clickable gelatin-oleic nanoparticles using fattigation-platform for cancer therapy, International Journal of Pharmaceutics, 545 (2018) 101-112",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ijpharm.2018.04.047",
   "year": 2018
  },
  {
   "n": 14,
   "cite": "K.-H. Lee*, C. Park*, G. Oh, J.-B. Park, B.-J. Lee, New blends of hydroxypropylmethylcellulose and Gelucire 44/14: physical property and controlled release of drugs with different solubility, Journal of Pharmaceutical Investigation, 48 (2018) 313-321",
-  "doi": null,
+  "doi": "https://doi.org/10.1007/s40005-017-0322-z",
   "year": 2018,
   "lead": "first"
  },
  {
   "n": 13,
   "cite": "N. Baek, G.-H. Oh, C. Park, T.T.T. Tran, Y.J. Park, E. Oh, H. Le, T.T.D. Tran, J.-B. Park, B.-J. Lee, Reprecipitation of poorly water-soluble cilostazol crystals using adsorbing carriers for enhanced dissolution and physicochemical modification, Journal of drug delivery science and technology, 43 (2018) 477-486",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.jddst.2017.11.006",
   "year": 2018
  },
  {
   "n": 12,
   "cite": "C. Park, N.M. Meghani, H.H. Amin, V.H. Nguyen, B.-J. Lee, Patient-centered drug delivery and its potential applications for unmet medical needs, Therapeutic delivery, 8 (2017) 775-790",
-  "doi": null,
+  "doi": "https://doi.org/10.4155/tde-2017-0039",
   "year": 2017,
   "lead": "first"
  },
  {
   "n": 11,
   "cite": "D. Luo, J.H. Kim, C. Park, E. Oh, J.-B. Park, J.-H. Cui, Q.-R. Cao, B.-J. Lee, Design of fixed dose combination and physicochemical characterization of enteric-coated bilayer tablet with circadian rhythmic variations containing telmisartan and pravastatin sodium, International Journal of Pharmaceutics, 523 (2017) 343-356",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ijpharm.2017.03.030",
   "year": 2017
  },
  {
   "n": 10,
   "cite": "W.-H. Kang, H. Van Nguyen, C. Park, Y.-W. Choi, B.-J. Lee, Modulation of microenvironmental pH for dual release and reduced in vivo gastrointestinal bleeding of aceclofenac using hydroxypropyl methylcellulose-based bilayered matrix tablet, European Journal of Pharmaceutical Sciences, 102 (2017) 85-93",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ejps.2017.02.039",
   "year": 2017
  },
  {
   "n": 9,
   "cite": "T. Kang, T.T.-T. Tran, C. Park, B.-J. Lee, Biomimetic shear stress and nanoparticulate drug delivery, Journal of Pharmaceutical Investigation, 47 (2017) 133-139",
-  "doi": null,
+  "doi": "https://doi.org/10.1007/s40005-017-0313-0",
   "year": 2017
  },
  {
   "n": 8,
   "cite": "H.H. Amin, N.M. Meghani, C. Park, T.T.-D. Tran, P.H.-L. Tran, B.-J. Lee, Fattigation-platform nanoparticles using apo-transferrin stearic acid as a core for receptor-oriented cancer targeting, Colloids and Surfaces B: Biointerfaces, 159 (2017) 571-579",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.colsurfb.2017.08.014",
   "year": 2017
  },
  {
   "n": 7,
   "cite": "H. Van Nguyen*, C. Park*, E. Oh, B.-J. Lee, Improving the dissolution rate of a poorly water-soluble drug via adsorption onto pharmaceutical diluents, Journal of Drug Delivery Science and Technology, 35 (2016) 146-154",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.jddst.2016.05.008",
   "year": 2016,
   "lead": "first"
  },
  {
   "n": 6,
   "cite": "T. Kang, C. Park, B.-J. Lee, Investigation of biomimetic shear stress on cellular uptake and mechanism of polystyrene nanoparticles in various cancer cell lines, Archives of pharmacal research, 39 (2016) 1663-1670",
-  "doi": null,
+  "doi": "https://doi.org/10.1007/s12272-016-0847-0",
   "year": 2016
  },
  {
   "n": 5,
   "cite": "T. Kang, C. Park, J.-S. Choi, J.-H. Cui, B.-J. Lee, Effects of shear stress on the cellular distribution of polystyrene nanoparticles in a biomimetic microfluidic system, Journal of Drug Delivery Science and Technology, 31 (2016) 130-136",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.jddst.2015.12.001",
   "year": 2016
  },
  {
   "n": 4,
   "cite": "T. Kang, Y. Cho, C. Park, S.-D. Kim, E. Oh, J.-H. Cui, Q.-R. Cao, B.-J. Lee, Effect of biomimetic shear stress on intracellular uptake and cell-killing efficiency of doxorubicin in a free and liposomal formulation, International journal of pharmaceutics, 510 (2016) 42-47",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ijpharm.2016.06.017",
   "year": 2016
  },
  {
   "n": 3,
   "cite": "T.-H. Tran*, C. Park*, T. Kang, Y.-J. Park, E. Oh, B.-J. Lee, Micromeritic properties and instrumental analysis of physical mixtures and solid dispersions with adsorbent containing losartan: Comparison of dissolution-differentiating factors, Powder Technology, 272 (2015) 269-275",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.powtec.2014.12.007",
   "year": 2015,
   "lead": "first"
  },
  {
   "n": 2,
   "cite": "C. Park, C.L.-N. Vo, T. Kang, E. Oh, B.-J. Lee, New method and characterization of self-assembled gelatin-oleic nanoparticles using a desolvation method via carbodiimide/N-hydroxysuccinimide (EDC/NHS) reaction, European Journal of Pharmaceutics and Biopharmaceutics, 89 (2015) 365-373",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ejpb.2014.12.002",
   "year": 2015,
   "lead": "first"
  },
  {
   "n": 1,
   "cite": "C.L.-N. Vo, C. Park, B.-J. Lee, Current trends and future perspectives of solid dispersions containing poorly water-soluble drugs, European journal of pharmaceutics and biopharmaceutics, 85 (2013) 799-813",
-  "doi": null,
+  "doi": "https://doi.org/10.1016/j.ejpb.2013.09.007",
   "year": 2013
  }
 ]
